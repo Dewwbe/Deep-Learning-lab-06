@@ -1,0 +1,2 @@
+•  Density: For an Erdős–Rényi G(n,p)G(n,p)G(n,p) with fixed ppp, the expected density stays around ppp as NNN increases. Your measured values will hover near ~0.1 (with small random fluctuations).
+•  Degree distribution: The mean degree grows roughly as (N−1)p(N-1)p(N−1)p. Variance is (N−1)p(1−p)(N-1)p(1-p)(N−1)p(1−p), so although the spread increases, the relative spread (std/mean) shrinks. Histograms become more bell-shaped and concentrate around a higher center as NNN increases.
